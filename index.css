@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.one, .two, .three, .four, .five, .six {
+    height: 100px;
+    width: 100px;
+    background-color: cadetblue;
+}
+
+.container {
+    gap: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+    .container {
+    gap: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+}
+
+@media (min-width: 1024px) {
+    .container {
+    gap: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+}
+
+@media (min-width: 1280px) {
+    .container {
+    gap: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+}
